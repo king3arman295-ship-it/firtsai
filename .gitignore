@@ -1,0 +1,7 @@
+ai_env/
+__pycache__/
+outputs/
+uploads/
+*.pyc
+.git
+.env
